@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Dados</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="login-container">
+        <h2>Meus Dados</h2>
+        <p id="perfil-nome-atual">Carregando usuario...</p>
+
+        <form id="perfil-form">
+            <input type="text" id="perfil-nome" name="nome" placeholder="Nome" required>
+            <input type="text" id="perfil-matricula" name="matricula" placeholder="Matricula" readonly>
+            <button type="submit" id="perfil-button">Alterar nome</button>
+        </form>
+
+        <form id="perfil-senha-form">
+            <input type="password" id="perfil-senha-atual" name="senhaAtual" placeholder="Senha atual" required>
+            <input type="password" id="perfil-nova-senha" name="novaSenha" placeholder="Nova senha" required>
+            <button type="submit" id="perfil-senha-button">Alterar senha</button>
+        </form>
+
+        <p id="perfil-message" role="alert"></p>
+
+        <div class="links">
+            <a href="home.html">Voltar para home</a>
+            <a href="carro.html">Carros</a>
+            <a href="multa.html">Multas</a>
+        </div>
+        <button type="button" id="perfil-sair-button">Sair</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

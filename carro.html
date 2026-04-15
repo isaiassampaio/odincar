@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carros</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="login-container home-container">
+        <h2>Carros</h2>
+        <p>Cadastre e acompanhe os veículos sob sua responsabilidade.</p>
+
+        <form id="carro-form">
+            <input type="text" id="carro-placa" name="placa" placeholder="Placa AAA-9999" maxlength="8" required>
+            <input type="text" id="carro-descricao" name="descricao" placeholder="Descricao" required>
+            <button type="submit" id="carro-button">Cadastrar carro</button>
+        </form>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Placa</th>
+                        <th>Descrição</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="carros-tbody">
+                    <tr>
+                        <td colspan="3">Carregando carros...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p id="carro-message" role="alert"></p>
+
+        <div class="links">
+            <a href="home.html">Voltar para home</a>
+            <a href="perfil.html">Meus Dados</a>
+            <a href="multa.html">Multas</a>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

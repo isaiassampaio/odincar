@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar senha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="login-container">
+        <h2>Cadastrar senha</h2>
+        <p>Antes de continuar, cadastre uma senha diferente da sua matricula.</p>
+
+        <form id="primeiro-acesso-form">
+            <input type="password" id="primeiro-acesso-nova-senha" name="novaSenha" placeholder="Nova senha" required>
+            <input type="password" id="primeiro-acesso-confirmar-senha" name="confirmarSenha" placeholder="Confirmar nova senha" required>
+            <button type="submit" id="primeiro-acesso-button">Cadastrar senha</button>
+        </form>
+
+        <p id="primeiro-acesso-message" role="alert"></p>
+        <button type="button" id="primeiro-acesso-sair-button">Sair</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

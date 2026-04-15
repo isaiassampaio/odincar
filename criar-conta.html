@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar Conta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="login-container">
+        <h2>Criar conta</h2>
+        <p>A senha inicial sera a propria matricula. No primeiro acesso, altere sua senha.</p>
+
+        <form id="criar-conta-form">
+            <input type="text" id="novo-nome" name="nome" placeholder="Nome" required>
+            <input type="text" id="nova-matricula" name="matricula" placeholder="Matrícula com 11 dígitos" inputmode="numeric" maxlength="11" required>
+            <button type="submit" id="criar-conta-button">Cadastrar</button>
+        </form>
+
+        <p id="criar-conta-message" role="alert"></p>
+
+        <div class="links">
+            <a href="index.html">Voltar para login</a>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
